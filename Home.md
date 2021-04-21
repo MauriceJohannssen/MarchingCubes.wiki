@@ -9,7 +9,7 @@ represents a set of constant, continuous values. This algorithm first published 
 
 PNED or **P**erlin **N**oise **E**nvironment **D**esigner is a small algorithm I wrote that's able to populate any shape with a wide range of weighted environmental objects e.g. grass, bushes, trees, etc. It uses Perlin Noise to dynamically decide on the position of objects as well as on the type of object that might be placed.
 
-I explain all details of each part of this project on their dedicated page!
+**I explain all details of each part of this project on their dedicated page!**
 
 ### Editor
 A script you see here a fully customizable from the Inspector in edit mode, with additional creation abilities.
