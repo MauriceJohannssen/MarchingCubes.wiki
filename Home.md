@@ -1,5 +1,12 @@
-# Hello there!
+## Hello there!
 
-## Thanks for your interest in my project!
+### Project description:
+My goal for this project was to create a 3-dimensional terrain using 'Marching Cubes' and 'Advanced Perlin Noise' as input.
+'Marching Cubes' is an algorithm to polygonize an isosurface, which basically boils down to being a volume in 3D space that
+represents a set of constant, continuous values. This algorithm first published on SIGGRAPH 1987 by Lorensen and Cline.
 
-On the individual pages 
+'Advanced Perlin Noise' is a noise-generating algorithm that, opposing to 'usual noise', generates gradual noise, meaning that noise values are changing gradually, thus creating a more natural and organic noise image. The algorithm was published in 2002 by its inventor Ken Perlin.
+
+PNED or **P**erlin **N**oise **E**nvironment **D**esigner is a small algorithm I wrote that's able to populate any shape with a wide range of weighted environmental objects e.g. grass, bushes, trees, etc. It uses Perlin Noise to dynamically decide on the position of objects as well as on the type of object that might be placed.
+
+I explain all details of each part of this project on their dedicated page!
