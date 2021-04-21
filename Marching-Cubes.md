@@ -9,6 +9,8 @@ I will go through the individual points that make up this algorithm showing it i
 
 Marching Cubes use as the name might imply, cubes. So the first part is pretty straight forward: I use a volume vector which sets the dimensions for my shape, then iterate through this space to obtain the Perlin Noise values for all 8 vertices per cube and save them together with the vertices themselves in a struct to use that information later on. The struct is really simple:
 
+![Screenshot 2021-04-21 124346](https://user-images.githubusercontent.com/60900273/115545414-12485a80-a2a4-11eb-92f9-bd4ad474f7a9.png)
+
 
 So here you see how I iterate through (x,y,z), create a new cube struct, and get the values by inputting the coordinates into the Perlin Noise function. Now here I made several adjustments that you will probably not see in the usual implementation. First of all, I check whether my coordinate lies on the outermost part of my shape and if so, consider it to be in the shape. That way I close off my shape to make it look better since the Perlin Noise is not a closed-off volume meaning that I can look 'inside' the shape, but more importantly this avoids pesky lighting artifacts.
 
