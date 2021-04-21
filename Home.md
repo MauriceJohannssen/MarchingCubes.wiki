@@ -14,5 +14,7 @@ I explain all details of each part of this project on their dedicated page!
 ### Editor
 A script you see here a fully customizable from the Inspector in edit mode, with additional creation abilities.
 
+![Screenshot 2021-04-21 135201](https://user-images.githubusercontent.com/60900273/115549312-ca780200-a2a8-11eb-967c-9a17af414aa9.png)
+
 
 
