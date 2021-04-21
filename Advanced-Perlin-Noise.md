@@ -9,4 +9,4 @@ page and use the same sources I used, they are all great!
 ## Implementation
 
 Starting off, I want to get a single value for a point in 3D space. So my input will be a 3D vector. It is important to understand that this algorithm works based on unit cubes (a cube with x,y,z being 1). So the first thing I do is to take that 3D coordinate, limit it to a range between 0-255 and extract the coordinates inside the unit cube. It's the location of the coordinate within the cube itself, which is basically the decimal place of the coordinate. This looks like this 
-![](![Screenshot 2021-04-21 115029](https://user-images.githubusercontent.com/60900273/115534462-17071180-a298-11eb-92e9-9e93b994244c.png))
+![Screenshot 2021-04-21 115029](https://user-images.githubusercontent.com/60900273/115534462-17071180-a298-11eb-92e9-9e93b994244c.png)
