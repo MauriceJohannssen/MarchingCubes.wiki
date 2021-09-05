@@ -1,3 +1,4 @@
+### Project Description
 My goal for this project was to create a 3-dimensional terrain using "Marching Cubes" and "Advanced Perlin Noise" as input.
 "Marching Cubes" is an algorithm to polygonize an isosurface, which basically boils down to being a volume in 3D space that
 represents a set of constant, continuous values. This algorithm was first published on SIGGRAPH 1987 by Lorensen and Cline.
